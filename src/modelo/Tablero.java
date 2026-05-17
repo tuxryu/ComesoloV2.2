@@ -49,9 +49,10 @@ public boolean validarMovimiento(int f1, int c1, int f2, int c2) {
     int dc = c2 - c1;
    //direcciones validas
     int[][] dirs = {
-        {2,0},{-2,0},{0,2},{0,-2}, //horizontal y vertical
-        {2,2},{-2,-2},{2,-2},{-2,2} //diagonal
-    };
+    {2,0}, {-2,0},   // vertical
+    {0,2}, {0,-2},   // horizontal
+    {2,2}, {-2,-2}   // diagonales válidas
+};
 
     boolean valido = false;
  // verifica direccion
