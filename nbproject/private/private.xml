@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/home/ryumanga/Descargas/ComeSoloV2.1-master/src/basedatos/BaseDatosHelper.java</file>
+            <file>file:/home/ryumanga/Descargas/ComeSoloV2.1-master/src/main/Main.java</file>
+            <file>file:/home/ryumanga/Descargas/ComeSoloV2.1-master/src/modelo/Juego.java</file>
+            <file>file:/home/ryumanga/Descargas/ComeSoloV2.1-master/src/vista/Menu.java</file>
+            <file>file:/home/ryumanga/Descargas/ComeSoloV2.1-master/src/vista/InicioDialog.java</file>
+            <file>file:/home/ryumanga/Descargas/ComeSoloV2.1-master/src/vista/JuegoView.java</file>
+            <file>file:/home/ryumanga/Descargas/ComeSoloV2.1-master/src/vista/TableroPanel.java</file>
+            <file>file:/home/ryumanga/Descargas/ComeSoloV2.1-master/src/modelo/Tablero.java</file>
+            <file>file:/home/ryumanga/Descargas/ComeSoloV2.1-master/src/modelo/Celda.java</file>
+            <file>file:/home/ryumanga/Descargas/ComeSoloV2.1-master/src/controlador/JuegoController.java</file>
+            <file>file:/home/ryumanga/Descargas/ComeSoloV2.1-master/src/state/FinState.java</file>
+            <file>file:/home/ryumanga/Descargas/ComeSoloV2.1-master/src/state/JugandoState.java</file>
+            <file>file:/home/ryumanga/Descargas/ComeSoloV2.1-master/src/state/State.java</file>
+            <file>file:/home/ryumanga/Descargas/ComeSoloV2.1-master/src/memento/Memento.java</file>
+            <file>file:/home/ryumanga/Descargas/ComeSoloV2.1-master/src/memento/MementoConcreto.java</file>
+        </group>
+    </open-files>
+</project-private>
